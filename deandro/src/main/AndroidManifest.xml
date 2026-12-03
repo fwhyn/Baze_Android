@@ -43,8 +43,19 @@
         <!--            </intent-filter>-->
         <!--        </activity>-->
 
+        <!--        <activity-->
+        <!--            android:name=".feature.presentation.learncompose.MainActivityCompose"-->
+        <!--            android:exported="true"-->
+        <!--            android:theme="@style/Theme.App.Starting">-->
+        <!--            <intent-filter>-->
+        <!--                <action android:name="android.intent.action.MAIN" />-->
+
+        <!--                <category android:name="android.intent.category.LAUNCHER" />-->
+        <!--            </intent-filter>-->
+        <!--        </activity>-->
+
         <activity
-            android:name=".feature.presentation.learncompose.MainActivityCompose"
+            android:name=".feature.presentation.learnnav.MainActivityNav"
             android:exported="true"
             android:theme="@style/Theme.App.Starting">
             <intent-filter>
